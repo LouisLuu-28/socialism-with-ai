@@ -20,8 +20,8 @@ export default function Home() {
           </p>
 
           <HighlightBox>
-            <strong>Câu hỏi then chốt:</strong> Liệu con người đang thật sự làm chủ công nghệ để phục vụ cuộc sống hay đang dần bị cuốn theo chính những công cụ do mình tạo ra?
-          </HighlightBox>
+            <strong> Liệu con người đang thật sự làm chủ công nghệ để phục vụ cuộc sống hay đang dần bị cuốn theo chính những công cụ do mình tạo ra?
+          </strong></HighlightBox>
 
           <p className="text-lg leading-relaxed">
             Hiện nay, nhiều người có xu hướng nhầm lẫn giữa mục tiêu và phương tiện khi xem công nghệ, nghề nghiệp, tiền bạc hay danh tiếng là đích đến cuối cùng của cuộc sống, trong khi những giá trị cốt lõi như hạnh phúc, phẩm giá và sự phát triển toàn diện của con người lại bị xem nhẹ.
@@ -112,7 +112,7 @@ export default function Home() {
 
             <TextCard title="c. Không tuyệt đối hóa hình thức hay công cụ">
               <p className="mb-4">
-                Hồ Chí Minh luôn cảnh báo nguy cơ giáo điều, máy móc, và đặt hình thức cao hơn mục tiêu thực chất. Theo Người, cơ chế, chính sách, công nghệ hay mô hình tổ chức đều chỉ là phương tiện.
+                Hồ Chí Minh luôn cảnh báo nguy cơ giáo điều, máy móc, và đặt hình thức cao hơn mục tiêu thực chất. Theo Bác, cơ chế, chính sách, công nghệ hay mô hình tổ chức đều chỉ là phương tiện.
               </p>
               <HighlightBox>
                 Nếu các phương tiện đó không phục vụ con người thì sẽ mất ý nghĩa. Quan điểm này vẫn còn nguyên giá trị trong bối cảnh hiện nay khi công nghệ, AI và kinh tế thị trường phát triển mạnh mẽ.
@@ -145,7 +145,7 @@ export default function Home() {
               Công cụ ngày càng mạnh và hấp dẫn
             </p>
             <p className="mb-4">
-              Ngày nay, AI, mạng xã hội và công nghệ số không chỉ là công cụ hỗ trợ mà còn tạo ra tiền bạc, danh tiếng, quyền lực, ảnh hưởng xã hội. Điều này khiến con người dễ nhầm lẫn giữa phương tiến và mục tiêu.
+              Ngày nay, AI, mạng xã hội và công nghệ số không chỉ là công cụ hỗ trợ mà còn tạo ra tiền bạc, danh tiếng, quyền lực, ảnh hưởng xã hội. Điều này khiến con người dễ nhầm lẫn giữa phương tiện và mục tiêu.
             </p>
             <p className="font-semibold text-accent mt-6 mb-2">
               Con người bắt đầu xem công cụ là đích đến
